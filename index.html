@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 Año, 3 Meses — Nuestra Historia Juntitos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,500;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="grain"></canvas>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ============ INTRO: TOCADISCOS ============ -->
+<div id="intro">
+  <div class="vinyl-intro" id="vinylIntro">
+    <div class="disc"><div class="disc-hole"></div></div>
+    <div class="tonearm"></div>
+  </div>
+  <p class="intro-code">EP. 01 — NUESTRA HISTORIA</p>
+  <p class="intro-cta">toca el disco para reproducir mi amorcito 💗</p>
+</div>
+
+<!-- ============ NAV CAPITULOS ============ -->
+<nav id="chapNav">
+  <a href="#scene-hero" data-label="I"></a>
+  <a href="#scene-contador" data-label="II"></a>
+  <a href="#carta" data-label="III"></a>
+  <a href="#galeria" data-label="IV"></a>
+  <a href="#video-section" data-label="V"></a>
+  <a href="#razones" data-label="VI"></a>
+</nav>
+
+<main id="story">
+
+  <!-- ESCENA I — HERO -->
+  <section id="scene-hero" class="scene">
+    <span class="scene-code">ESCENA I — 00:00:00</span>
+    <h1 class="scene-title" data-typewriter="1 año, 3 meses"></h1>
+    <p class="scene-sub">y seguimos escribiendo esta historia juntos mi amor 💗.</p>
+    <p class="tomorrow-tag">nuestro aniversario es mañana, 3 de agosto</p>
+    <span class="scroll-arrow">continuar ↓</span>
+  </section>
+
+  <!-- ESCENA II — CONTADOR -->
+  <section id="scene-contador" class="scene">
+    <span class="scene-code">ESCENA II — Nuestro Tiempo Juntitos 💗</span>
+    <h2 class="scene-heading">Cada segundo, contando</h2>
+    <div class="stat-row">
+      <div class="stat"><span class="stat-n" id="c-dias">0</span><span class="stat-l">días</span></div>
+      <div class="stat"><span class="stat-n" id="c-horas">0</span><span class="stat-l">horas</span></div>
+      <div class="stat"><span class="stat-n" id="c-min">0</span><span class="stat-l">min</span></div>
+      <div class="stat"><span class="stat-n" id="c-seg">0</span><span class="stat-l">seg</span></div>
+    </div>
+    <div class="fun-row">
+      <div><span class="fun-n" id="f-abrazos">—</span><span class="fun-l">abrazos aprox.</span></div>
+      <div><span class="fun-n" id="f-mensajes">—</span><span class="fun-l">mensajes enviados</span></div>
+      <div><span class="fun-n" id="f-sonrisas">—</span><span class="fun-l">sonrisas causadas</span></div>
+    </div>
+  </section>
+
+  <!-- CAPITULOS DE LA HISTORIA (generados por JS, uno por escena a pantalla completa) -->
+  <div id="chaptersContainer"></div>
+
+  <!-- ESCENA III — CARTA -->
+  <section id="carta" class="flow-section">
+    <span class="flow-code">ESCENA III — LA CARTA</span>
+    <h2 class="flow-heading">Lo eres todo para mi amorcito 💗</h2>
+    <div class="letter">
+      <p>Bueno mi amorcito 💗 ya cumplimos 1 año y 3 meses juntitos ha pasado tan rapido el tiempo yo creo que el tiempo nos odia jajaja pero bueno mi
+        amorcito 💗 recordarte que te amo demasiado mucho mucho muuuucho..., gracias por todos estos dias increibles a tu lado, de verdad que eres la mujer de vida y 
+        de todas mi vidas posibles me has demostrado que encontrar al amor de mi vida fue posible contigo, gracias por apoyarme siempre cuando ni yo mismo a veces 
+        creo en mi, siempre estas ahi tu apoyandome si importar el porque, gracias por ser ese lugar seguro y paz cuando estoy contigo mi amorcito 💗 de verdad anhelo el 
+        dia en que te vea frente a mi viniendo con un vestido blanco y lograr se esposos y tenernos el uno al otro, vivir en nuestra casita y despertar cada dia a tu lado
+        diciendote buenos dias y ya por el telefono, espero algun dia darte todo lo que te mereces mi amorcito 💗 y no tengas que preocuparte por nada, siempre estare ahi 
+        para ti mi amorcito 💗 no te dejare nunca solita, te apoyare en cada momento de tu vida en los logros que tengas y aconsejarte siempre mi amorcito 💗 siempre para 
+        mi seras mi princesita chiquita 💗 perdon por las veces que te hize sentir mal mi amorcito 💗 de verdad que mejorare por nosotros porque yo quiero llegar contigo 
+        hasta que seamos viejitos y nos estemos gritando por nos escucharnos jajaja te amo con mi vida mi amorcito 💗 gracias por ser la mejor novia del mundo 💗
+      </p>
+      <p class="signature">— Siempre seras el amor de mi vida 💗</p>
+    </div>
+  </section>
+
+  <!-- ESCENA IV — GALERIA / FILMSTRIP -->
+  <section id="galeria" class="flow-section">
+    <span class="flow-code">ESCENA IV — Nuestras Fotos Juntitos 💗</span>
+    <h2 class="flow-heading">Nuestros Recuerdos</h2>
+    <p class="flow-note">Arrastra para ver más mi amor 💗 — haz clic en cualquier foto para ampliarla.</p>
+    <div class="filmstrip-wrap">
+      <div class="filmstrip" id="filmstrip">
+        <!-- Reemplaza cada src="" por tu foto, ej: src="fotos/foto1.jpg" -->
+        <figure class="frame"><span class="frame-num">01</span><img src="foto2.jpeg" alt="Foto 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto1.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">02</span><img src="foto3.jpeg" alt="Foto 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto2.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">03</span><img src="foto11.jpeg" alt="Foto 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto3.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">04</span><img src="foto12.jpeg" alt="Foto 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto4.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">05</span><img src="foto13.jpeg" alt="Foto 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto5.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">06</span><img src="foto14.jpeg" alt="Foto 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto6.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">07</span><img src="foto15.jpeg" alt="Foto 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto7.jpg</span></figure>
+        <figure class="frame"><span class="frame-num">08</span><img src="foto16.jpeg" alt="Foto 8" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"><span class="frame-ph" style="display:none">fotos/foto8.jpg</span></figure>
+      </div> <!-- 5, 6, 7, 8, 9, 10 y 1-->
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span class="lb-close" id="lbClose">✕</span>
+    <span class="lb-nav lb-prev" id="lbPrev">‹</span>
+    <img id="lbImg" src="" alt="">
+    <span class="lb-nav lb-next" id="lbNext">›</span>
+  </div>
+
+<!-- ESCENA V — VIDEO -->
+<section id="video-section" class="flow-section">
+  <span class="flow-code">ESCENA V — Te amo 💗</span>
+  <h2 class="flow-heading">un pequeño videito 💗</h2>
+  <div class="video-frame">
+    <!-- Reemplaza "Video Project.mp4" por el nombre de tu archivo -->
+    <video autoplay muted loop playsinline poster="">
+      <source src="video_1.mp4" type="video/mp4">
+      Tu navegador no soporta el video.
+    </video>
+  </div>
+</section>
+
+  <!-- ESCENA VI — RAZONES -->
+  <section id="razones" class="flow-section">
+    <span class="flow-code">ESCENA VI — CRÉDITOS DE AMOR</span>
+    <h2 class="flow-heading">Lo que más amo de ti</h2>
+    <div class="reasons-grid">
+      <div class="reason"><span class="r-num">01</span>Tu forma de sonreir y ver el mundo.</div>
+      <div class="reason"><span class="r-num">02</span>Cómo cuidas cada detalle con quienes amas.</div>
+      <div class="reason"><span class="r-num">03</span>Tu paciencia conmigo, incluso en mis peores días.</div>
+      <div class="reason"><span class="r-num">04</span>Que sigues eligiéndome, un día tras otro.</div>
+      <div class="reason"><span class="r-num">05</span>Como eres transparente y tu misma conmigo.</div>
+      <div class="reason"><span class="r-num">06</span>Que a tu lado todo se siente como estar en casa.</div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <footer id="cierre">
+    <span class="flow-code">FIN — POR AHORA</span>
+    <p class="cierre-msg">Gracias por estos 15 meses juntitos mi amorcito 💗. Y esto es solo el comienzo de todo lo que viene 💗</p>
+    <button id="burstBtn">presiona aquí 💗</button>
+    <p class="cierre-small">Te amo, hoy y siempre mi amorcito 💗</p>
+  </footer>
+
+</main>
+
+<!-- ============ TOCADISCOS FLOTANTE ============ -->
+<div id="vinylPlayer">
+  <div class="vinyl-disc" id="vinylDisc"><div class="vinyl-hole"></div></div>
+  <div class="vinyl-info">
+    <span class="vinyl-title">Te amo mi princesita 💗</span>
+    <div class="vinyl-eq"><span></span><span></span><span></span></div>
+  </div>
+  <input type="range" id="vol" min="0" max="1" step="0.01" value="0.6">
+</div>
+
+<!-- Reemplaza "musica.mp3" por tu archivo de audio -->
+<audio id="bgMusic" src="te_voy_amar.mp3" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
